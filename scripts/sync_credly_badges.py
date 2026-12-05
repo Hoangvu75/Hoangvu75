@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch public Credly badges and render them in a compact, curated order."""
+"""Fetch public Credly badges and render a compact, uniform badge grid."""
 
 import json
 import os
@@ -12,7 +12,7 @@ README = Path(os.environ.get("README_FILE", "README.md"))
 START = "<!-- START CREDLY BADGES -->"
 END = "<!-- END CREDLY BADGES -->"
 
-# Match Credly badge names in the exact order used on the public profile.
+# Keep the same order as the user's Credly profile.
 PREFERRED_ORDER = [
     "kubestronaut",
     "cka:",
@@ -25,6 +25,10 @@ PREFERRED_ORDER = [
     "cca:",
     "ica:",
 ]
+
+COLUMNS = 4
+IMAGE_SIZE = 88
+CELL_HEIGHT = 178
 
 
 def fetch_badges():
@@ -65,19 +69,26 @@ def render_badges(badges):
         url = escape(badge["url"], quote=True)
         image = escape(badge["image_url"], quote=True)
         cells.append(
-            '    <td align="center" valign="top" width="25%">'
-            f'<a href="{url}"><img src="{image}" width="100" height="100" '
-            f'alt="{name}" /></a><br /><strong>{name}</strong></td>'
+            f'    <td align="center" valign="middle" width="25%" height="{CELL_HEIGHT}">'
+            f'<a href="{url}"><img src="{image}" width="{IMAGE_SIZE}" '
+            f'height="{IMAGE_SIZE}" alt="{name}" /></a><br />'
+            f'<strong>{name}</strong></td>'
         )
 
     rows = []
-    for offset in range(0, len(cells), 4):
-        row_cells = cells[offset:offset + 4]
-        while len(row_cells) < 4:
-            row_cells.append('    <td width="25%"></td>')
+    for offset in range(0, len(cells), COLUMNS):
+        row_cells = cells[offset:offset + COLUMNS]
+        while len(row_cells) < COLUMNS:
+            row_cells.append(
+                f'    <td align="center" valign="middle" width="25%" height="{CELL_HEIGHT}"></td>'
+            )
         rows.append("  <tr>\n" + "\n".join(row_cells) + "\n  </tr>")
 
-    return '<table width="100%">\n' + "\n".join(rows) + "\n</table>"
+    return (
+        f'<table width="100%">\n'
+        + "\n".join(rows)
+        + "\n</table>"
+    )
 
 
 def main():
@@ -93,7 +104,7 @@ def main():
     before, remainder = content.split(START, 1)
     _, after = remainder.split(END, 1)
     README.write_text(f"{before}{START}\n{generated}\n{END}{after}", encoding="utf-8")
-    print(f"Rendered {len(badges)} public Credly badges in the configured order.")
+    print(f"Rendered {len(badges)} public Credly badges in a uniform {COLUMNS}-column grid.")
 
 
 if __name__ == "__main__":
