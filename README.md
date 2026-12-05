@@ -86,17 +86,6 @@ Badges are automatically synchronized from my public Credly profile every day. T
 </table>
 <!-- END CREDLY BADGES -->
 
-**PDF certificates**
-
-- [CKA — Certified Kubernetes Administrator](certifications/cka.pdf)
-- [CKAD — Certified Kubernetes Application Developer](certifications/ckad.pdf)
-- [CKS — Certified Kubernetes Security Specialist](certifications/cks.pdf)
-- [KCNA — Kubernetes and Cloud Native Associate](certifications/kcna.pdf)
-- [KCSA — Kubernetes and Cloud Native Security Associate](certifications/kcsa.pdf)
-- [CNPE — Certified Cloud Native Platform Engineer](certifications/cnpe.pdf)
-- [ICA — Istio Certified Associate](certifications/ica.pdf)
-- [LFCS — Linux Foundation Certified System Administrator](certifications/lfcs.pdf)
-
 ## 🛠️ Technical Skills
 
 **Cloud & Infrastructure**
