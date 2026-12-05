@@ -51,96 +51,31 @@ I focus on building and operating cloud-native infrastructure, improving deliver
 
 <div align="center">
 
-<table width="100%" bgcolor="#ffffff">
-  <tr>
-    <td align="center" bgcolor="#ffffff">
-      <img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="170" alt="CNCF Kubestronaut badge" />
-      <h3><font color="#17324d">CNCF Kubestronaut</font></h3>
-      <p><strong><font color="#17324d">The 104th Kubestronaut in Vietnam</font></strong></p>
-      <p><font color="#475569">Recognized by the Cloud Native Computing Foundation</font></p>
-    </td>
-  </tr>
-</table>
+### CNCF Kubestronaut
+
+**The 104th Kubestronaut in Vietnam**
+
+Recognized by the Cloud Native Computing Foundation.
 
 </div>
 
 ## 🏅 Certifications
 
-Click a badge or **View PDF certificate** to open the certificate stored in this repository.
+Badges are automatically synchronized from my public Credly profile every day. The list includes all public Credly badges, including Kubestronaut and CCA.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="certifications/cka.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2021/09/kubernetes-cka-color.svg" width="120" alt="CKA certification badge" />
-      </a>
-      <br /><strong>CKA</strong>
-      <br />Certified Kubernetes Administrator
-      <br /><sub><a href="certifications/cka.pdf">View PDF certificate ↗</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="certifications/cks.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2020/11/kubernetes-security-specialist-logo.svg" width="120" alt="CKS certification badge" />
-      </a>
-      <br /><strong>CKS</strong>
-      <br />Certified Kubernetes Security Specialist
-      <br /><sub><a href="certifications/cks.pdf">View PDF certificate ↗</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="certifications/ckad.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2021/09/kubernetes-ckad-color.svg" width="120" alt="CKAD certification badge" />
-      </a>
-      <br /><strong>CKAD</strong>
-      <br />Certified Kubernetes Application Developer
-      <br /><sub><a href="certifications/ckad.pdf">View PDF certificate ↗</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <a href="certifications/kcsa.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2024/03/kubernetes-kcsa-color.svg" width="120" alt="KCSA certification badge" />
-      </a>
-      <br /><strong>KCSA</strong>
-      <br />Kubernetes and Cloud Native Security Associate
-      <br /><sub><a href="certifications/kcsa.pdf">View PDF certificate ↗</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="certifications/kcna.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2021/09/kcna_color.svg" width="120" alt="KCNA certification badge" />
-      </a>
-      <br /><strong>KCNA</strong>
-      <br />Kubernetes and Cloud Native Associate
-      <br /><sub><a href="certifications/kcna.pdf">View PDF certificate ↗</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="certifications/cnpe.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2026/01/CNPE-Cert-Badge.svg" width="120" alt="CNPE certification badge" />
-      </a>
-      <br /><strong>CNPE</strong>
-      <br />Certified Cloud Native Platform Engineer
-      <br /><sub><a href="certifications/cnpe.pdf">View PDF certificate ↗</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"></td>
-    <td align="center" width="33%">
-      <a href="certifications/ica.pdf">
-        <img src="https://www.cncf.io/wp-content/uploads/2024/03/ica-icon-color.svg" width="120" alt="Istio Certified Associate (ICA) certification badge" />
-      </a>
-      <br /><strong>ICA</strong>
-      <br />Istio Certified Associate
-      <br /><sub><a href="certifications/ica.pdf">View PDF certificate ↗</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="certifications/lfcs.pdf">
-        <img src="https://training.linuxfoundation.org/wp-content/uploads/2020/08/LF35_AnniversaryBadge-lfcs-300x300.png" width="120" alt="Linux Foundation Certified System Administrator (LFCS) certification badge" />
-      </a>
-      <br /><strong>LFCS</strong>
-      <br />Linux Foundation Certified System Administrator
-      <br /><sub><a href="certifications/lfcs.pdf">View PDF certificate ↗</a></sub>
-    </td>
-  </tr>
-</table>
+<!-- START CREDLY BADGES -->
+<!-- END CREDLY BADGES -->
+
+**PDF certificates**
+
+- [CKA — Certified Kubernetes Administrator](certifications/cka.pdf)
+- [CKAD — Certified Kubernetes Application Developer](certifications/ckad.pdf)
+- [CKS — Certified Kubernetes Security Specialist](certifications/cks.pdf)
+- [KCNA — Kubernetes and Cloud Native Associate](certifications/kcna.pdf)
+- [KCSA — Kubernetes and Cloud Native Security Associate](certifications/kcsa.pdf)
+- [CNPE — Certified Cloud Native Platform Engineer](certifications/cnpe.pdf)
+- [ICA — Istio Certified Associate](certifications/ica.pdf)
+- [LFCS — Linux Foundation Certified System Administrator](certifications/lfcs.pdf)
 
 ## 🛠️ Technical Skills
 
