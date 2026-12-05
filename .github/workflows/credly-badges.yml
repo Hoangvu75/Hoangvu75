@@ -1,0 +1,30 @@
+name: Sync Credly badges
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: credly-badge-sync
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    name: Update profile README
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync public Credly badges
+        uses: jd-35656/readme-credly-badges@v1
+        with:
+          credly_username: "huy-hoang-vu.c9841079"
+          badge_size: "150x150"
+          badge_sort_by: "issued"
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_repo: ${{ github.repository }}
+          github_branch: "main"
+          readme_file: "README.md"
+          commit_message: "chore: sync Credly badges"
