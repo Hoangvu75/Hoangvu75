@@ -17,14 +17,27 @@ jobs:
     name: Update profile README
     runs-on: ubuntu-latest
     steps:
-      - name: Sync public Credly badges
-        uses: jd-35656/readme-credly-badges@v1
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          credly_username: "huy-hoang-vu.c9841079"
-          badge_size: "150x150"
-          badge_sort_by: "issued"
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          github_repo: ${{ github.repository }}
-          github_branch: "main"
-          readme_file: "README.md"
-          commit_message: "chore: sync Credly badges"
+          python-version: "3.12"
+
+      - name: Generate compact Credly badge grid
+        env:
+          CREDLY_USERNAME: "huy-hoang-vu.c9841079"
+        run: python scripts/sync_credly_badges.py
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README is already up to date."
+          else
+            git commit -m "chore: sync Credly badges"
+            git push
+          fi
