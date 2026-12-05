@@ -61,7 +61,6 @@ Recognized by the Cloud Native Computing Foundation.
 
 ## 🏅 Certifications
 
-Badges are automatically synchronized from my public Credly profile every day. The list includes all public Credly badges, including Kubestronaut and CCA.
 
 <!-- START CREDLY BADGES -->
 <table width="100%">
