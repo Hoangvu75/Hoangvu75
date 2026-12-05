@@ -65,7 +65,24 @@ Badges are automatically synchronized from my public Credly profile every day. T
 
 <!-- START CREDLY BADGES -->
 <table width="100%">
-
+  <tr>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/ef5f9991-7231-4a18-8980-67385f650a2d"><img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="88" height="88" alt="Kubestronaut" /></a><br /><strong>Kubestronaut</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/0fbeb45b-de31-4d9d-a044-94e050fd620b"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="88" height="88" alt="CKA: Certified Kubernetes Administrator" /></a><br /><strong>CKA: Certified Kubernetes Administrator</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/7be1eb76-fb0c-44a1-8022-16d320aa16c6"><img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" width="88" height="88" alt="CKS: Certified Kubernetes Security Specialist" /></a><br /><strong>CKS: Certified Kubernetes Security Specialist</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/bfd65828-b28b-40be-a7f8-2dccf5e61398"><img src="https://images.credly.com/images/93609502-0c3a-4d80-8570-5548e8116ead/blob" width="88" height="88" alt="CNPE: Certified Cloud Native Platform Engineer" /></a><br /><strong>CNPE: Certified Cloud Native Platform Engineer</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/6ee5e349-a654-4e58-8b5f-d9dc24389ccb"><img src="https://images.credly.com/images/1677b995-9642-44e2-8961-026f84810bbc/blob" width="88" height="88" alt="LFCS: Linux Foundation Certified Systems Administrator" /></a><br /><strong>LFCS: Linux Foundation Certified Systems Administrator</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/85c24a9d-d197-42b7-b4ee-260ddbd7bb24"><img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="88" height="88" alt="CKAD: Certified Kubernetes Application Developer" /></a><br /><strong>CKAD: Certified Kubernetes Application Developer</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/e33a7791-78d2-4971-b6cd-bf13e5672e41"><img src="https://images.credly.com/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" width="88" height="88" alt="KCSA: Kubernetes and Cloud Native Security Associate" /></a><br /><strong>KCSA: Kubernetes and Cloud Native Security Associate</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/e6b6825a-eea2-476c-9650-2f9b0d5b5c19"><img src="https://images.credly.com/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" width="88" height="88" alt="KCNA: Kubernetes and Cloud Native Associate" /></a><br /><strong>KCNA: Kubernetes and Cloud Native Associate</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/2bf4904f-3f7c-4b24-824e-7af386227e29"><img src="https://images.credly.com/images/729367b3-0344-4b00-a6da-53e1807f808a/image.png" width="88" height="88" alt="CCA: Cilium Certified Associate" /></a><br /><strong>CCA: Cilium Certified Associate</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/916414ce-13fa-49f7-b005-4cb58835f14e"><img src="https://images.credly.com/images/d7d4ddc8-7df8-4c03-9343-507b51e0ef99/image.png" width="88" height="88" alt="ICA: Istio Certified Associate" /></a><br /><strong>ICA: Istio Certified Associate</strong></td>
+    <td align="center" valign="middle" width="25%" height="178"></td>
+    <td align="center" valign="middle" width="25%" height="178"></td>
+  </tr>
 </table>
 <!-- END CREDLY BADGES -->
 
