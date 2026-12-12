@@ -53,6 +53,14 @@ I focus on building and operating cloud-native infrastructure, improving deliver
 
 ### CNCF Kubestronaut
 
+<!-- START KUBESTRONAUT BADGE -->
+<div align="center">
+
+<a href="https://www.credly.com/badges/ef5f9991-7231-4a18-8980-67385f650a2d"><img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="120" height="120" alt="Kubestronaut" /></a>
+
+</div>
+<!-- END KUBESTRONAUT BADGE -->
+
 **The 104th Kubestronaut in Vietnam**
 
 Recognized by the Cloud Native Computing Foundation.
@@ -65,7 +73,7 @@ Recognized by the Cloud Native Computing Foundation.
 <!-- START CREDLY BADGES -->
 <table width="100%">
   <tr>
-    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/ef5f9991-7231-4a18-8980-67385f650a2d"><img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="88" height="88" alt="Kubestronaut" /></a><br /><strong>Kubestronaut</strong></td>
+
     <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/0fbeb45b-de31-4d9d-a044-94e050fd620b"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="88" height="88" alt="CKA: Certified Kubernetes Administrator" /></a><br /><strong>CKA: Certified Kubernetes Administrator</strong></td>
     <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/7be1eb76-fb0c-44a1-8022-16d320aa16c6"><img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" width="88" height="88" alt="CKS: Certified Kubernetes Security Specialist" /></a><br /><strong>CKS: Certified Kubernetes Security Specialist</strong></td>
     <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/bfd65828-b28b-40be-a7f8-2dccf5e61398"><img src="https://images.credly.com/images/93609502-0c3a-4d80-8570-5548e8116ead/blob" width="88" height="88" alt="CNPE: Certified Cloud Native Platform Engineer" /></a><br /><strong>CNPE: Certified Cloud Native Platform Engineer</strong></td>
