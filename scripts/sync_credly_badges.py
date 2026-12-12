@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch public Credly badges and render a compact, uniform badge grid."""
+"""Fetch public Credly badges and render Kubestronaut separately from certifications."""
 
 import json
 import os
@@ -11,10 +11,11 @@ USERNAME = os.environ.get("CREDLY_USERNAME", "huy-hoang-vu.c9841079")
 README = Path(os.environ.get("README_FILE", "README.md"))
 START = "<!-- START CREDLY BADGES -->"
 END = "<!-- END CREDLY BADGES -->"
+KUBE_START = "<!-- START KUBESTRONAUT BADGE -->"
+KUBE_END = "<!-- END KUBESTRONAUT BADGE -->"
 
-# Keep the same order as the user's Credly profile.
+# Keep the same order as the user's Credly profile, excluding Kubestronaut.
 PREFERRED_ORDER = [
-    "kubestronaut",
     "cka:",
     "cks:",
     "cnpe:",
@@ -24,6 +25,7 @@ PREFERRED_ORDER = [
     "kcna:",
     "cca:",
     "ica:",
+    "cba:",
 ]
 
 COLUMNS = 4
@@ -62,6 +64,17 @@ def sort_badges(badges):
     return sorted(badges, key=order_key)
 
 
+def render_kubestronaut(badge):
+    name = escape(badge["name"])
+    url = escape(badge["url"], quote=True)
+    image = escape(badge["image_url"], quote=True)
+    return (
+        '<div align="center">\n\n'
+        f'<a href="{url}"><img src="{image}" width="120" height="120" alt="{name}" /></a>\n\n'
+        '</div>'
+    )
+
+
 def render_badges(badges):
     cells = []
     for badge in badges:
@@ -84,27 +97,44 @@ def render_badges(badges):
             )
         rows.append("  <tr>\n" + "\n".join(row_cells) + "\n  </tr>")
 
-    return (
-        f'<table width="100%">\n'
-        + "\n".join(rows)
-        + "\n</table>"
-    )
+    return '<table width="100%">\n' + "\n".join(rows) + "\n</table>"
+
+
+def replace_section(content, start_marker, end_marker, generated):
+    if start_marker not in content or end_marker not in content:
+        raise RuntimeError(f"Missing README markers: {start_marker} / {end_marker}")
+    before, remainder = content.split(start_marker, 1)
+    _, after = remainder.split(end_marker, 1)
+    return f"{before}{start_marker}\n{generated}\n{end_marker}{after}"
 
 
 def main():
     content = README.read_text(encoding="utf-8")
-    if START not in content or END not in content:
-        raise RuntimeError("Credly marker comments are missing from README.md")
-
-    badges = sort_badges(fetch_badges())
+    badges = fetch_badges()
     if not badges:
         raise RuntimeError("Credly returned no public badges; refusing to erase the README section")
 
-    generated = render_badges(badges)
-    before, remainder = content.split(START, 1)
-    _, after = remainder.split(END, 1)
-    README.write_text(f"{before}{START}\n{generated}\n{END}{after}", encoding="utf-8")
-    print(f"Rendered {len(badges)} public Credly badges in a uniform {COLUMNS}-column grid.")
+    kubestronaut = next(
+        (badge for badge in badges if badge["name"].strip().lower() == "kubestronaut"),
+        None,
+    )
+    if kubestronaut is None:
+        raise RuntimeError("Credly did not return the Kubestronaut badge; refusing to remove it")
+
+    certifications = [badge for badge in badges if badge is not kubestronaut]
+    certifications = sort_badges(certifications)
+
+    content = replace_section(
+        content, KUBE_START, KUBE_END, render_kubestronaut(kubestronaut)
+    )
+    content = replace_section(
+        content, START, END, render_badges(certifications)
+    )
+    README.write_text(content, encoding="utf-8")
+    print(
+        f"Rendered Kubestronaut separately and {len(certifications)} certification badges "
+        f"in a uniform {COLUMNS}-column grid."
+    )
 
 
 if __name__ == "__main__":
