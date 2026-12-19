@@ -87,7 +87,7 @@ Recognized by the Cloud Native Computing Foundation.
   <tr>
     <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/916414ce-13fa-49f7-b005-4cb58835f14e"><img src="https://images.credly.com/images/d7d4ddc8-7df8-4c03-9343-507b51e0ef99/image.png" width="88" height="88" alt="ICA: Istio Certified Associate" /></a><br /><strong>ICA: Istio Certified Associate</strong></td>
     <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/4f0ae827-9a2f-4663-b738-cad1afafd58c"><img src="https://images.credly.com/images/d84e4fb0-dc7f-4d79-b1eb-a8a973da4965/image.png" width="88" height="88" alt="CBA: Certified Backstage Associate" /></a><br /><strong>CBA: Certified Backstage Associate</strong></td>
-    <td align="center" valign="middle" width="25%" height="178"></td>
+    <td align="center" valign="middle" width="25%" height="178"><a href="https://www.credly.com/badges/05c3e6d9-b621-4085-bfce-bc3c037e9d48"><img src="https://images.credly.com/images/2592935a-d8fa-405d-b40a-711a75454fc2/image.png" width="88" height="88" alt="KCA: Kyverno Certified Associate" /></a><br /><strong>KCA: Kyverno Certified Associate</strong></td>
     <td align="center" valign="middle" width="25%" height="178"></td>
   </tr>
 </table>
